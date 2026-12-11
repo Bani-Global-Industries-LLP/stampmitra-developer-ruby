@@ -23,7 +23,7 @@ group :lint do
 end
 
 group :docs do
-  gem 'yard', '0.9.45'
+  gem 'yard', '0.9.46'
 end
 
 group :audit do
