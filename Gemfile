@@ -18,12 +18,12 @@ end
 
 group :lint do
   gem 'rubocop', '1.92.0'
-  gem 'rubocop-minitest', '0.41.0'
+  gem 'rubocop-minitest', '0.42.0'
   gem 'rubocop-rake', '0.7.1'
 end
 
 group :docs do
-  gem 'yard', '0.9.45'
+  gem 'yard', '0.9.49'
 end
 
 group :audit do
